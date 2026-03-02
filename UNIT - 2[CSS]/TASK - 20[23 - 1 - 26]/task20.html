@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Selectors in CSS: Element, Class, ID, Grouping</title>
+  <style>
+    /* Element Selector: applies to all <p> elements */
+    p {
+      color: #2563eb;
+      font-size: 1.15em;
+      margin-bottom: 10px;
+    }
+
+    /* Class Selector: applies to elements with .highlight class */
+    .highlight {
+      background-color: #f9e79f;
+      border-left: 4px solid #f1c40f;
+      padding: 8px;
+    }
+
+    /* ID Selector: applies to element with id="main-title" */
+    #main-title {
+      color: #d35400;
+      font-size: 1.5em;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    /* Grouping Selectors: applies to multiple elements at once */
+    h2, h3, .grouped {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      letter-spacing: 1px;
+      color: #16a085;
+    }
+    .grouped {
+      background: #e8f8f5;
+      padding: 5px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <h2 id="main-title">CSS Selector Examples</h2>
+
+  <h3>1. Element Selector</h3>
+  <p>This paragraph is styled by the <strong>element selector</strong> <code>p { ... }</code>.</p>
+  <p>All &lt;p&gt; tags in this section have the same color and size.</p>
+
+  <h3>2. Class Selector</h3>
+  <div class="highlight">
+    This <strong>div</strong> is using the <code>.highlight</code> class selector.<br>
+    Class selectors let you reuse styles across multiple elements.
+  </div>
+  <p class="highlight">You can also apply the <span style="font-weight:bold;">.highlight</span> class to paragraphs, like this one!</p>
+
+  <h3>3. ID Selector</h3>
+  <p id="main-title">This text uses the <code>#main-title</code> ID selector (example for demonstration). Only one element should use a given ID.</p>
+
+  <h3>4. Grouping Selectors</h3>
+  <ul>
+    <li class="grouped">This list item uses the <code>.grouped</code> class.</li>
+    <li>Heading tags (<code>h2, h3</code>) and anything with <code>.grouped</code> share extra styles through a <strong>grouped selector</strong>.</li>
+  </ul>
+  <div class="grouped">
+    This <code>div</code> also uses the grouped selector, styled along with <code>h2</code> and <code>h3</code>!
+  </div>
+</body>
+</html>

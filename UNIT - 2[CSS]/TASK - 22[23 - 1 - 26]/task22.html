@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Color Values and Background Examples</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      margin: 0;
+      padding: 0;
+    }
+    h2 {
+      text-align: center;
+      color: #1e272e;
+      margin: 22px 0 16px;
+    }
+    .color-examples {
+      display: flex;
+      justify-content: space-around;
+      margin: 30px 0 24px;
+      gap: 24px;
+    }
+    .color-block {
+      flex: 1 1 0;
+      border-radius: 8px;
+      padding: 18px;
+      margin: 0 6px;
+      color: #fff;
+      text-shadow: 1px 1px 3px #3333;
+      font-size: 1.15em;
+      box-shadow: 0 2px 12px #0002;
+      text-align: center;
+    }
+    .hex {
+      background-color: #e67e22; /* hex color */
+    }
+    .rgb {
+      background-color: rgb(46, 204, 113); /* rgb color */
+    }
+    .hsl {
+      background-color: hsl(210, 80%, 50%); /* hsl color */
+    }
+
+    .background-image-demo {
+      border-radius: 10px;
+      padding: 24px;
+      background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #fff;
+      margin: 28px 10vw 20px;
+      min-height: 160px;
+      box-shadow: 0 2px 16px #0004;
+      text-shadow: 1px 1px 10px #000a;
+    }
+    .repeat-demo {
+      margin: 28px 10vw 20px;
+      border-radius: 10px;
+      padding: 24px 18px 60px;
+      background-image:
+        url('https://upload.wikimedia.org/wikipedia/commons/5/55/Light-blue-checkered-background.png');
+      background-repeat: repeat;
+      background-size: 60px 60px;
+      background-color: #fff;
+      border: 2px solid #cfd8dc;
+      color: #333;
+      box-shadow: 0 1px 7px #aaa1;
+    }
+    .gradient-demo {
+      margin: 32px 10vw;
+      padding: 26px;
+      border-radius: 10px;
+      color: #fff;
+      background: 
+        linear-gradient(135deg, #1e90ff 0%, #ff7c7c 60%, #fff35c 100%);
+      font-size: 1.25em;
+      text-shadow: 1px 1px 6px #2226;
+      box-shadow: 0 1px 10px #0002;
+      text-align: center;
+    }
+    @media (max-width: 700px) {
+      .color-examples {
+        flex-direction: column;
+        gap: 12px;
+      }
+      .background-image-demo, .repeat-demo, .gradient-demo {
+        margin: 20px 3vw;
+        font-size: 1em;
+        padding: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h2>Color Values in CSS</h2>
+  <div class="color-examples">
+    <div class="color-block hex">
+      <strong>Hex:</strong> <code>#e67e22</code>
+    </div>
+    <div class="color-block rgb">
+      <strong>RGB:</strong> <code>rgb(46, 204, 113)</code>
+    </div>
+    <div class="color-block hsl">
+      <strong>HSL:</strong> <code>hsl(210, 80%, 50%)</code>
+    </div>
+  </div>
+
+  <h2>Background Image & Attachment</h2>
+  <div class="background-image-demo">
+    <strong>Background Image (with <code>background-attachment: fixed</code>):</strong><br>
+    This box uses a background photo that stays fixed when you scroll!
+  </div>
+
+  <h2>Background Repeat</h2>
+  <div class="repeat-demo">
+    <strong>Background Image with <code>background-repeat: repeat</code>:</strong><br>
+    This box shows a tiny repeated checkerboard pattern. By changing <code>background-repeat</code> and <code>background-size</code>, you can control how backgrounds tile!
+  </div>
+
+  <h2>CSS Gradients</h2>
+  <div class="gradient-demo">
+    <strong>Linear Gradient Example:</strong><br>
+    <code>background: linear-gradient(135deg, #1e90ff, #ff7c7c, #fff35c);</code>
+    <br>
+    Gradients can be used as backgrounds for smooth color transitions!
+  </div>
+</body>
+</html>

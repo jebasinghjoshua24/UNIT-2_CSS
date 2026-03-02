@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display & Overflow Demo</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 30px;
+        }
+
+        /* BLOCK */
+        .block {
+            display: block;
+            width: 200px;
+            height: 50px;
+            background: lightblue;
+            margin-bottom: 10px;
+        }
+
+        /* INLINE */
+        .inline {
+            display: inline;
+            width: 200px;   /* Won't work */
+            height: 50px;   /* Won't work */
+            background: orange;
+        }
+
+        /* INLINE-BLOCK */
+        .inline-block {
+            display: inline-block;
+            width: 150px;
+            height: 60px;
+            background: purple;
+            color: white;
+            text-align: center;
+            line-height: 60px;
+            margin: 5px;
+        }
+
+        /* NONE */
+        .hidden {
+            display: none;
+        }
+
+        /* OVERFLOW */
+        .overflow-box {
+            width: 200px;
+            height: 80px;
+            border: 2px solid black;
+            margin-top: 20px;
+            padding: 10px;
+        }
+
+        .visible { overflow: visible; }
+        .hidden-overflow { overflow: hidden; }
+        .scroll { overflow: scroll; }
+        .auto { overflow: auto; }
+    </style>
+</head>
+<body>
+
+    <h2>Block Example</h2>
+    <div class="block">Block 1</div>
+    <div class="block">Block 2</div>
+
+    <h2>Inline Example</h2>
+    <span class="inline">Inline 1</span>
+    <span class="inline">Inline 2</span>
+
+    <h2>Inline-Block Example</h2>
+    <div class="inline-block">Box 1</div>
+    <div class="inline-block">Box 2</div>
+    <div class="inline-block">Box 3</div>
+
+    <h2>Display None</h2>
+    <div class="block hidden">You cannot see me 👀</div>
+
+    <h2>Overflow Examples</h2>
+
+    <div class="overflow-box visible">
+        This text is too big for the box. It will overflow outside the box.
+    </div>
+
+    <div class="overflow-box hidden-overflow">
+        This text is too big for the box. It will be clipped.
+    </div>
+
+    <div class="overflow-box scroll">
+        This text is too big for the box. Scrollbars will appear.
+    </div>
+
+    <div class="overflow-box auto">
+        This text is too big for the box. Scrollbars appear only if needed.
+    </div>
+
+</body>
+</html>

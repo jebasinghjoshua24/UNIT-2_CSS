@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive SVG + Flex + Grid Demo</title>
+<style>
+/* -------------------- RESET -------------------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* -------------------- ROOT -------------------- */
+html {
+    font-size: 16px; /* base rem unit */
+}
+
+/* -------------------- BODY -------------------- */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    background: #f5f5f5;
+}
+
+/* ===================== NAVBAR ===================== */
+.navbar {
+    display: flex;
+    flex-direction: column; /* mobile-first */
+    justify-content: space-between;
+    align-items: center;
+    background: black;
+    color: white;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo svg {
+    width: 2rem;
+    height: auto;
+    margin-right: 0.5rem;
+    fill: white;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+}
+
+/* ===================== HERO ===================== */
+.hero {
+    width: 100%;
+    height: 50vh;
+    background: linear-gradient(135deg, #ff7f50, #ffb347);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: calc(1.5rem + 2vw);
+    color: white;
+    text-align: center;
+}
+
+/* ===================== PRODUCT GRID ===================== */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.25rem;
+    padding: 2rem;
+}
+
+.card {
+    background: white;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+.card h3 {
+    margin: 0.5rem 0;
+    font-size: 1.25rem;
+}
+
+.card p {
+    color: #555;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.card button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.card button:hover {
+    background: #333;
+}
+
+/* ===================== FOOTER ===================== */
+.footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 1rem 2rem;
+    font-size: 0.9rem;
+}
+
+/* ===================== MEDIA QUERIES ===================== */
+@media (min-width: 768px) {
+    .navbar {
+        flex-direction: row;
+    }
+
+    .nav-links {
+        flex-direction: row;
+        margin-top: 0;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero {
+        font-size: calc(2rem + 1vw);
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">
+        <!-- SVG Logo -->
+        <svg viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="40"/>
+        </svg>
+        MyStore
+    </div>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    Welcome to MyStore!<br>Find your perfect products below.
+</div>
+
+<!-- PRODUCT GRID -->
+<div class="products">
+    <div class="card">
+        <!-- Responsive SVG Product Icon -->
+        <svg viewBox="0 0 100 100" width="100%" height="auto">
+            <rect x="10" y="10" width="80" height="80" fill="#ff7f50"/>
+        </svg>
+        <h3>Product 1</h3>
+        <p>$19.99</p>
+        <button>Buy Now</button>
+    </div>
+    <div class="card">
+        <svg viewBox="0 0 100 100" width="100%" height="auto">
+            <circle cx="50" cy="50" r="40" fill="#6a5acd"/>
+        </svg>
+        <h3>Product 2</h3>
+        <p>$29.99</p>
+        <button>Buy Now</button>
+    </div>
+    <div class="card">
+        <img src="https://via.placeholder.com/250" alt="Product 3" class="responsive">
+        <h3>Product 3</h3>
+        <p>$39.99</p>
+        <button>Buy Now</button>
+    </div>
+    <div class="card">
+        <img src="https://via.placeholder.com/250" alt="Product 4" class="responsive">
+        <h3>Product 4</h3>
+        <p>$49.99</p>
+        <button>Buy Now</button>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    &copy; 2026 MyStore. All rights reserved.
+</div>
+
+</body>
+</html>
